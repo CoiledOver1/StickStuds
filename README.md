@@ -21,6 +21,14 @@ Tooling
 
 
 
+
+
+
+People outside of the US can use: m1.6x13mm FHCS and a 2mm drill bit
+
+
+
+
 Instructions in releases!!!!!
 
 
