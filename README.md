@@ -14,9 +14,9 @@ Tooling
 
 -pin vise 5204A41
 
--End mill 3073A18
+-end mill 3073A18
 
--Drill bit 29115A711
+-drill bit 29115A711
 
 
 
