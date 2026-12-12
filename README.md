@@ -1,6 +1,7 @@
 
 # StickStuds
 A Stick box upgrade for Phob GameCube controllers
+
 *NO AI was used in the making of this project or documentation*
 
 --McMaster--
